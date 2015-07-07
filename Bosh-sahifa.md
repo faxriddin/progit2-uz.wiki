@@ -1,0 +1,2 @@
+progit2-uz wikisiga xush kelibsiz!
+Ushbu wikini yaratlishidan maqsad kitobda foydalanilgan ba'zi bir terminlarni mushohadali kelishuvlarni sahifalarda yoritib borish va boshqalarni ham bahramand etishdir.
